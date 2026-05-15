@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Lift</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 24px; line-height: 1.6; }
+    h1 { margin-bottom: 0.25em; }
+    h2 { margin-top: 2em; }
+    p, li { margin-bottom: 0.5em; }
+    code { background: #f2f2f7; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <p><em>Last updated: 13 May 2026 · Effective for Lift v1.0+</em></p>
+
+  <p>Lift is a strength-training logbook. We — Zhang Jiahao, sole developer, contact <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a> — built Lift to keep your training data on your phone, not on our servers (we don't operate any).</p>
+
+  <h2>What data does Lift collect about you?</h2>
+  <p><strong>Nothing.</strong> Every category in Apple's App Privacy nutrition label is marked <em>Not Collected</em>. Specifically:</p>
+  <ul>
+    <li>No analytics SDKs (we ship no third-party SDKs of any kind).</li>
+    <li>No advertising identifiers.</li>
+    <li>No crash reporters beyond Apple's own (TestFlight / App Store Connect).</li>
+    <li>No account system — Lift never asks you to sign in.</li>
+  </ul>
+
+  <h2>What data does Lift store on your device?</h2>
+  <ul>
+    <li>Your workouts (sets, reps, weights, dates, exercises).</li>
+    <li>Your personal records.</li>
+    <li>Your programme attachment (current weights, fail counters).</li>
+    <li>Your preferences (unit, rest timer default, plate set).</li>
+  </ul>
+  <p>All on-device data is stored in Apple's SwiftData (backed by SQLite) with <code>NSFileProtectionComplete</code>. Apple's standard device encryption protects it.</p>
+
+  <h2>HealthKit</h2>
+  <p>If you opt in (Pro tier, Apple Watch required for read), Lift reads your heart rate during a session and writes one Workout sample per completed session into the Health app. HealthKit data never leaves your device or our app sandbox. We never read HealthKit categories beyond heart rate, and never write anything other than Workout samples.</p>
+
+  <h2>CloudKit sync (Pro+, opt-in)</h2>
+  <p>If you enable iCloud sync, your training records sync via Apple's CloudKit private database (<code>iCloud.com.atrium.lift</code>) under your Apple ID. Apple, not we, hosts and encrypts this data. We have no access to it. You can disable sync at any time in Settings → iCloud → Lift.</p>
+
+  <h2>StoreKit subscription</h2>
+  <p>Apple processes all subscriptions. Lift never sees your payment information. We see only opaque entitlement status (active / not active) returned by StoreKit 2 on-device.</p>
+
+  <h2>Children</h2>
+  <p>Lift is rated 4+ and is safe for children. We do not knowingly collect data from anyone, including children. There is no social feed, no chat, no in-app communication.</p>
+
+  <h2>Your rights</h2>
+  <p>Delete the app and all on-device data is gone. If you used CloudKit sync, sign into iCloud.com → Settings → Apps Using iCloud → Lift → Delete data, to also clear the iCloud copy.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If we ever change this policy, we will update the date at the top and explain the change in the in-app What's New.</p>
+
+  <h2>Contact</h2>
+  <p>Questions: <a href="mailto:jasperabundant@gmail.com">jasperabundant@gmail.com</a>.</p>
+</body>
+</html>
